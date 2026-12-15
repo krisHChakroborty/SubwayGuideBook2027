@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sub Build & Recipe Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>SUB <span>BUILD GUIDE</span></h1>
+        <p>Bread, Veggies, Cheese & Sauce Standard Formula</p>
+    </header>
+
+    <main class="container">
+        <!-- Search & Portion Selector -->
+        <div class="controls">
+            <input 
+                type="text" 
+                id="searchInput" 
+                placeholder="Type sub name (e.g., Paneer Tikka, Aloo Patty)..." 
+                onkeyup="filterSubs()"
+            >
+            <select id="portionSelect" onchange="filterSubs()">
+                <option value="6inch" selected>6-Inch Sub</option>
+                <option value="footlong">Footlong (12-Inch)</option>
+                <option value="wrap">Signature Wrap</option>
+                <option value="salad">Salad Bowl</option>
+            </select>
+        </div>
+
+        <!-- Quick Category / Item Buttons -->
+        <div class="quick-buttons" id="quickButtons"></div>
+
+        <!-- Results Area -->
+        <div id="resultsContainer" class="results-grid"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

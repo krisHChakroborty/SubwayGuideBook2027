@@ -1,42 +1,113 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sub Build & Recipe Guide</title>
+
+    <title>Subway Bread Preparation Guide</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <header class="header">
-        <h1>SUB <span>BUILD GUIDE</span></h1>
-        <p>Bread, Veggies, Cheese & Sauce Standard Formula</p>
-    </header>
+<header>
+    <div class="logo">🥖 SUBWAY BREAD ACADEMY</div>
 
-    <main class="container">
-        <!-- Search & Portion Selector -->
-        <div class="controls">
-            <input 
-                type="text" 
-                id="searchInput" 
-                placeholder="Type sub name (e.g., Paneer Tikka, Aloo Patty)..." 
-                onkeyup="filterSubs()"
-            >
-            <select id="portionSelect" onchange="filterSubs()">
-                <option value="6inch" selected>6-Inch Sub</option>
-                <option value="footlong">Footlong (12-Inch)</option>
-                <option value="wrap">Signature Wrap</option>
-                <option value="salad">Salad Bowl</option>
-            </select>
-        </div>
+    <h1>Bread Preparation Guide</h1>
 
-        <!-- Quick Category / Item Buttons -->
-        <div class="quick-buttons" id="quickButtons"></div>
+    <p>Complete Bread Making Process</p>
+</header>
 
-        <!-- Results Area -->
-        <div id="resultsContainer" class="results-grid"></div>
-    </main>
+<main class="container">
 
-    <script src="script.js"></script>
+    <div class="step-number">STEP 01 / 11</div>
+
+    <h2>01. Panning</h2>
+
+    <p class="subtitle">BREAD PREPARATION PROCESS</p>
+
+    <div class="content">
+
+        <!-- DESCRIPTION SECTION -->
+
+        <section class="description">
+
+            <h3>Description</h3>
+
+            <div class="languages">
+
+                <button class="active"
+                    onclick="changeLanguage('English', this)">
+                    English
+                </button>
+
+                <button onclick="changeLanguage('Hindi', this)">
+                    Hindi
+                </button>
+
+                <button onclick="changeLanguage('Marathi', this)">
+                    Marathi
+                </button>
+
+                <button onclick="changeLanguage('Bangla', this)">
+                    Bangla
+                </button>
+
+                <button onclick="changeLanguage('Kannada', this)">
+                    Kannada
+                </button>
+
+            </div>
+
+            <div class="text-box">
+
+                <span id="languageName">English</span>
+
+                <p id="description"></p>
+
+                <button id="readMore"
+                    class="read-more"
+                    onclick="toggleReadMore()">
+                    Read More
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- FIXED IMAGE SECTION -->
+
+        <section class="image-section">
+
+            <h3>Panning Process</h3>
+
+            <div class="image-box">
+
+                <img
+                    src="images/panning.jpg"
+                    alt="Bread Panning Process">
+
+            </div>
+
+            <p class="image-caption">
+                Preparing frozen breadsticks for retarding
+            </p>
+
+        </section>
+
+    </div>
+
+</main>
+
+<footer>
+    SUBWAY BREAD ACADEMY
+    <p>LEARN • PREPARE • PERFECT</p>
+</footer>
+
+<script src="script.js"></script>
+
 </body>
 </html>

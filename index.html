@@ -1,113 +1,154 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Subway Bread Preparation Guide</title>
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subway Bread Preparation Guide</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<header>
-    <div class="logo">🥖 SUBWAY BREAD ACADEMY</div>
+  <header class="header">
+    <h1>Subway Bread Preparation Guide</h1>
+    <p>Step-by-step bread preparation process</p>
+  </header>
 
-    <h1>Bread Preparation Guide</h1>
+  <main class="container">
 
-    <p>Complete Bread Making Process</p>
-</header>
+    <!-- STEP 1: PANNING -->
+    <section class="step-card" id="panning">
+      <div class="step-content">
+        <div class="step-number">STEP 01</div>
+        <h2>Panning</h2>
 
-<main class="container">
+        <div class="language-section">
+          <span class="language-name">English</span>
+          <div class="languages">
+            <button data-language="English">English</button>
+            <button data-language="Hindi">हिंदी</button>
+            <button data-language="Marathi">मराठी</button>
+            <button data-language="Bangla">বাংলা</button>
+            <button data-language="Kannada">ಕನ್ನಡ</button>
+          </div>
+        </div>
 
-    <div class="step-number">STEP 01 / 11</div>
+        <p class="step-description"></p>
+        <button class="read-more" type="button">Read More</button>
+        <button class="listen-button" type="button">🔊 Listen</button>
+      </div>
 
-    <h2>01. Panning</h2>
+      <div class="image-section">
+        <div class="image-box">
+          <img src="images/panning.jpg" alt="Panning bread preparation"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="image-placeholder">Add Panning Image</div>
+        </div>
+        <p class="image-caption">Panning Process</p>
+      </div>
+    </section>
 
-    <p class="subtitle">BREAD PREPARATION PROCESS</p>
+    <!-- STEP 2: RETARDING -->
+    <section class="step-card" id="retarding">
+      <div class="step-content">
+        <div class="step-number">STEP 02</div>
+        <h2>Retarding</h2>
 
-    <div class="content">
+        <div class="language-section">
+          <span class="language-name">English</span>
+          <div class="languages">
+            <button data-language="English">English</button>
+            <button data-language="Hindi">हिंदी</button>
+            <button data-language="Marathi">मराठी</button>
+            <button data-language="Bangla">বাংলা</button>
+            <button data-language="Kannada">ಕನ್ನಡ</button>
+          </div>
+        </div>
 
-        <!-- DESCRIPTION SECTION -->
+        <p class="step-description"></p>
+        <button class="read-more" type="button">Read More</button>
+        <button class="listen-button" type="button">🔊 Listen</button>
+      </div>
 
-        <section class="description">
+      <div class="image-section">
+        <div class="image-box">
+          <img src="images/retarding.jpg" alt="Retarding bread preparation"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="image-placeholder">Add Retarding Image</div>
+        </div>
+        <p class="image-caption">Retarding Process</p>
+      </div>
+    </section>
 
-            <h3>Description</h3>
+    <!-- STEP 3: PREHEATING -->
+    <section class="step-card" id="preheating">
+      <div class="step-content">
+        <div class="step-number">STEP 03</div>
+        <h2>Preheating</h2>
 
-            <div class="languages">
+        <div class="language-section">
+          <span class="language-name">English</span>
+          <div class="languages">
+            <button data-language="English">English</button>
+            <button data-language="Hindi">हिंदी</button>
+            <button data-language="Marathi">मराठी</button>
+            <button data-language="Bangla">বাংলা</button>
+            <button data-language="Kannada">ಕನ್ನಡ</button>
+          </div>
+        </div>
 
-                <button class="active"
-                    onclick="changeLanguage('English', this)">
-                    English
-                </button>
+        <p class="step-description"></p>
+        <button class="read-more" type="button">Read More</button>
+        <button class="listen-button" type="button">🔊 Listen</button>
+      </div>
 
-                <button onclick="changeLanguage('Hindi', this)">
-                    Hindi
-                </button>
+      <div class="image-section">
+        <div class="image-box">
+          <img src="images/preheating.jpg" alt="Preheating bread equipment"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="image-placeholder">Add Preheating Image</div>
+        </div>
+        <p class="image-caption">Preheating Process</p>
+      </div>
+    </section>
 
-                <button onclick="changeLanguage('Marathi', this)">
-                    Marathi
-                </button>
+    <!-- STEP 4: SPRAYING -->
+    <section class="step-card" id="spraying">
+      <div class="step-content">
+        <div class="step-number">STEP 04</div>
+        <h2>Spraying</h2>
 
-                <button onclick="changeLanguage('Bangla', this)">
-                    Bangla
-                </button>
+        <div class="language-section">
+          <span class="language-name">English</span>
+          <div class="languages">
+            <button data-language="English">English</button>
+            <button data-language="Hindi">हिंदी</button>
+            <button data-language="Marathi">मराठी</button>
+            <button data-language="Bangla">বাংলা</button>
+            <button data-language="Kannada">ಕನ್ನಡ</button>
+          </div>
+        </div>
 
-                <button onclick="changeLanguage('Kannada', this)">
-                    Kannada
-                </button>
+        <p class="step-description"></p>
+        <button class="read-more" type="button">Read More</button>
+        <button class="listen-button" type="button">🔊 Listen</button>
+      </div>
 
-            </div>
+      <div class="image-section">
+        <div class="image-box">
+          <img src="images/spraying.jpg" alt="Spraying bread preparation"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="image-placeholder">Add Spraying Image</div>
+        </div>
+        <p class="image-caption">Spraying Process</p>
+      </div>
+    </section>
 
-            <div class="text-box">
+  </main>
 
-                <span id="languageName">English</span>
+  <footer class="footer">
+    <p>Subway Bread Preparation Guide</p>
+  </footer>
 
-                <p id="description"></p>
-
-                <button id="readMore"
-                    class="read-more"
-                    onclick="toggleReadMore()">
-                    Read More
-                </button>
-
-            </div>
-
-        </section>
-
-
-        <!-- FIXED IMAGE SECTION -->
-
-        <section class="image-section">
-
-            <h3>Panning Process</h3>
-
-            <div class="image-box">
-
-                <img
-                    src="images/panning.jpg"
-                    alt="Bread Panning Process">
-
-            </div>
-
-            <p class="image-caption">
-                Preparing frozen breadsticks for retarding
-            </p>
-
-        </section>
-
-    </div>
-
-</main>
-
-<footer>
-    SUBWAY BREAD ACADEMY
-    <p>LEARN • PREPARE • PERFECT</p>
-</footer>
-
-<script src="script.js"></script>
-
+  <script src="script.js"></script>
 </body>
 </html>

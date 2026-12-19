@@ -148,11 +148,6 @@ body {
   background: #055b34;
 }
 
-.listen-button:disabled {
-  opacity: 0.65;
-  cursor: not-allowed;
-}
-
 .image-section {
   width: 100%;
 }
@@ -198,7 +193,6 @@ body {
   margin-top: 40px;
 }
 
-/* Mobile responsive design */
 @media (max-width: 768px) {
   .header {
     padding: 25px 12px;

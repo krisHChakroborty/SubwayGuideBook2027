@@ -8,11 +8,8 @@ Panning is simple. It's all about preparing frozen breadsticks for slow defrosti
 Let's learn how we have to do panning.
 
 1. Take out frozen breadsticks from the freezer (-18 degree Celsius).
-
 2. Remove the breadsticks from the pack.
-
 3. Put 10 frozen breadsticks into a bread pan with a Silpat liner.
-
 4. Do not put more than 10 breads on a single tray.`,
 
     retarding: `Retarding.
@@ -42,7 +39,6 @@ You have to ensure that this step is done before your bread is ready to go into 
 How do you prepare the proofer?
 
 1. Press the "Proofer" button so that the temperature can range between 100°F (37.8°C) and 105°F (40.6°C).
-
 2. The humidity should range between 80% and 85%.
 
 How do you prepare your oven?
@@ -58,13 +54,9 @@ While your equipment is getting ready for perfect proofing, it is time to prepar
 Before learning about the spraying process, let us understand how to prepare the bread.
 
 1. Remove the bread from the retarder and place it into the bread forms.
-
 2. Gently lift the form. Do not over-handle the bread.
-
 3. Straighten out the breadsticks.
-
 4. Make sure all the breadsticks reach from end to end in the form.
-
 5. Do not overstretch the bread.
 
 Now your bread is ready for spraying.
@@ -78,12 +70,47 @@ This helps keep your bread moist.
 Important precautions:
 
 1. Do not overspray the water.
-
 2. Do not give your bread a bath of water.
 
 Overspraying can affect the texture and colour of your bread. It may also cause blisters to appear on top of the bread.
 
-Keep these points in mind while spraying.`
+Keep these points in mind while spraying.`,
+
+    seasoning: `Seasoning.
+
+Seasoning is the next step after spraying.
+
+After spraying the bread with water, we apply the correct seasoning to the bread types that require it.
+
+We have five bread types:
+
+1. Parmesan Oregano
+2. Roasted Garlic
+3. White Italian
+4. Multigrain
+5. Multigrain Honey Oat
+
+We have three seasoning options:
+
+1. Parmesan Oregano Seasoning
+2. Roasted Garlic Seasoning
+3. Honey Oat Mix
+
+Which bread needs which seasoning?
+
+1. Parmesan Oregano bread - Use Parmesan Oregano Seasoning.
+2. Roasted Garlic bread - Use Roasted Garlic Seasoning.
+3. Multigrain Honey Oat bread - Use Honey Oat Mix.
+4. White Italian bread - No seasoning is required.
+5. Multigrain bread - No seasoning is required.
+
+Important points:
+
+- Seasoning is done after spraying.
+- Use the correct seasoning for the correct bread type.
+- White Italian and Multigrain breads do not require seasoning.
+
+Always follow the correct bread preparation procedure and your restaurant's standard operating instructions.`
   },
 
   Hindi: {
@@ -94,11 +121,8 @@ Keep these points in mind while spraying.`
 आइए जानते हैं कि पैनिंग कैसे करनी है।
 
 1. फ्रीजर से फ्रोजन ब्रेडस्टिक्स निकालें। फ्रीजर का तापमान -18 डिग्री सेल्सियस होता है।
-
 2. ब्रेडस्टिक्स को पैक से बाहर निकालें।
-
 3. सिलपैट लाइनर वाले ब्रेड पैन में 10 फ्रोजन ब्रेडस्टिक्स रखें।
-
 4. एक ट्रे में 10 से ज्यादा ब्रेड न रखें।`,
 
     retarding: `रिटार्डिंग।
@@ -127,8 +151,7 @@ Keep these points in mind while spraying.`
 
 प्रूफर कैसे तैयार करें?
 
-1. "Proofer" बटन दबाएं, ताकि तापमान 100°F (37.8°C) से 105°F (40.6°C) के बीच रहे।
-
+1. Proofer बटन दबाएं, ताकि तापमान 100°F (37.8°C) से 105°F (40.6°C) के बीच रहे।
 2. ह्यूमिडिटी 80% से 85% के बीच होनी चाहिए।
 
 ओवन कैसे तैयार करें?
@@ -144,13 +167,9 @@ Keep these points in mind while spraying.`
 स्प्रेइंग की प्रक्रिया समझने से पहले जानते हैं कि ब्रेड को कैसे तैयार करना है।
 
 1. ब्रेड को रिटार्डर से निकालकर ब्रेड फॉर्म में रखें।
-
 2. फॉर्म को धीरे से उठाएं। ब्रेड को बार-बार न छुएं।
-
 3. ब्रेडस्टिक्स को सीधा करें।
-
 4. ध्यान रखें कि सभी ब्रेडस्टिक्स फॉर्म के एक छोर से दूसरे छोर तक पहुंचें।
-
 5. ब्रेड को ज्यादा खींचकर लंबा न करें।
 
 अब आपकी ब्रेड स्प्रेइंग के लिए तैयार है।
@@ -164,12 +183,47 @@ Keep these points in mind while spraying.`
 जरूरी सावधानियां:
 
 1. पानी का ज्यादा स्प्रे न करें।
-
 2. ब्रेड को पानी से पूरी तरह न भिगोएं।
 
-ज्यादा पानी डालने से ब्रेड की बनावट और रंग खराब हो सकता है। ब्रेड के ऊपर बुलबुले या छाले भी बन सकते हैं।
+ज्यादा पानी डालने से ब्रेड की बनावट और रंग खराब हो सकता है। ब्रेड के ऊपर छाले भी बन सकते हैं।
 
-स्प्रेइंग करते समय इन बातों का ध्यान रखें।`
+स्प्रेइंग करते समय इन बातों का ध्यान रखें।`,
+
+    seasoning: `सीज़निंग।
+
+स्प्रेइंग के बाद अगला स्टेप सीज़निंग है।
+
+ब्रेड पर पानी का स्प्रे करने के बाद, जिन ब्रेड को सीज़निंग की जरूरत होती है, उन पर सही सीज़निंग लगाई जाती है।
+
+हमारे पास 5 प्रकार की ब्रेड हैं:
+
+1. Parmesan Oregano
+2. Roasted Garlic
+3. White Italian
+4. Multigrain
+5. Multigrain Honey Oat
+
+हमारे पास 3 प्रकार की सीज़निंग हैं:
+
+1. Parmesan Oregano Seasoning
+2. Roasted Garlic Seasoning
+3. Honey Oat Mix
+
+किस ब्रेड पर कौन-सी सीज़निंग लगानी है?
+
+1. Parmesan Oregano ब्रेड - Parmesan Oregano Seasoning लगाएं।
+2. Roasted Garlic ब्रेड - Roasted Garlic Seasoning लगाएं।
+3. Multigrain Honey Oat ब्रेड - Honey Oat Mix लगाएं।
+4. White Italian ब्रेड - सीज़निंग की जरूरत नहीं है।
+5. Multigrain ब्रेड - सीज़निंग की जरूरत नहीं है।
+
+जरूरी बातें:
+
+- सीज़निंग हमेशा स्प्रेइंग के बाद की जाती है।
+- सही ब्रेड पर सही सीज़निंग का इस्तेमाल करें।
+- White Italian और Multigrain ब्रेड पर सीज़निंग नहीं लगाई जाती।
+
+हमेशा ब्रेड तैयार करने की सही प्रक्रिया और अपने रेस्टोरेंट के स्टैंडर्ड ऑपरेटिंग निर्देशों का पालन करें।`
   },
 
   Marathi: {
@@ -180,11 +234,8 @@ Keep these points in mind while spraying.`
 पॅनिंग कसे करायचे ते जाणून घेऊया.
 
 1. फ्रीजरमधून फ्रोजन ब्रेडस्टिक्स बाहेर काढा. फ्रीजरचे तापमान -18 डिग्री सेल्सिअस असते.
-
 2. ब्रेडस्टिक्स पॅकमधून बाहेर काढा.
-
 3. सिलपॅट लाइनर असलेल्या ब्रेड पॅनमध्ये 10 फ्रोजन ब्रेडस्टिक्स ठेवा.
-
 4. एका ट्रेमध्ये 10 पेक्षा जास्त ब्रेड ठेवू नका.`,
 
     retarding: `रिटार्डिंग.
@@ -213,8 +264,7 @@ Keep these points in mind while spraying.`
 
 प्रूफर कसा तयार करायचा?
 
-1. "Proofer" बटण दाबा, जेणेकरून तापमान 100°F (37.8°C) ते 105°F (40.6°C) दरम्यान राहील.
-
+1. Proofer बटण दाबा, जेणेकरून तापमान 100°F (37.8°C) ते 105°F (40.6°C) दरम्यान राहील.
 2. आर्द्रता 80% ते 85% दरम्यान असावी.
 
 ओव्हन कसा तयार करायचा?
@@ -230,13 +280,9 @@ Keep these points in mind while spraying.`
 स्प्रेइंग प्रक्रिया शिकण्यापूर्वी ब्रेड कशी तयार करायची ते समजून घेऊया.
 
 1. ब्रेड रिटार्डरमधून बाहेर काढा आणि ब्रेड फॉर्ममध्ये ठेवा.
-
 2. फॉर्म हळूवारपणे उचला. ब्रेडला वारंवार हात लावू नका.
-
 3. ब्रेडस्टिक्स सरळ करा.
-
 4. सर्व ब्रेडस्टिक्स फॉर्मच्या एका टोकापासून दुसऱ्या टोकापर्यंत पोहोचतील याची खात्री करा.
-
 5. ब्रेड जास्त ताणू नका.
 
 आता तुमची ब्रेड स्प्रेइंगसाठी तयार आहे.
@@ -250,12 +296,47 @@ Keep these points in mind while spraying.`
 महत्त्वाच्या सूचना:
 
 1. पाण्याचा जास्त स्प्रे करू नका.
-
 2. ब्रेड पूर्णपणे पाण्यात भिजल्यासारखी करू नका.
 
 जास्त पाणी फवारल्यामुळे ब्रेडचा पोत आणि रंग खराब होऊ शकतो. ब्रेडच्या वरच्या बाजूला फोड किंवा बुडबुडे देखील येऊ शकतात.
 
-स्प्रेइंग करताना या गोष्टी लक्षात ठेवा.`
+स्प्रेइंग करताना या गोष्टी लक्षात ठेवा.`,
+
+    seasoning: `सीझनिंग.
+
+स्प्रेइंगनंतर पुढील पायरी म्हणजे सीझनिंग.
+
+ब्रेडवर पाण्याचा स्प्रे केल्यानंतर, ज्या ब्रेडला सीझनिंगची गरज आहे त्यावर योग्य सीझनिंग लावले जाते.
+
+आपल्याकडे 5 प्रकारच्या ब्रेड आहेत:
+
+1. Parmesan Oregano
+2. Roasted Garlic
+3. White Italian
+4. Multigrain
+5. Multigrain Honey Oat
+
+आपल्याकडे 3 प्रकारची सीझनिंग आहेत:
+
+1. Parmesan Oregano Seasoning
+2. Roasted Garlic Seasoning
+3. Honey Oat Mix
+
+कोणत्या ब्रेडवर कोणती सीझनिंग वापरायची?
+
+1. Parmesan Oregano ब्रेड - Parmesan Oregano Seasoning वापरा.
+2. Roasted Garlic ब्रेड - Roasted Garlic Seasoning वापरा.
+3. Multigrain Honey Oat ब्रेड - Honey Oat Mix वापरा.
+4. White Italian ब्रेड - सीझनिंगची गरज नाही.
+5. Multigrain ब्रेड - सीझनिंगची गरज नाही.
+
+महत्त्वाच्या गोष्टी:
+
+- सीझनिंग नेहमी स्प्रेइंगनंतर केली जाते.
+- योग्य ब्रेडसाठी योग्य सीझनिंग वापरा.
+- White Italian आणि Multigrain ब्रेडवर सीझनिंग लावण्याची गरज नाही.
+
+ब्रेड तयार करण्याची योग्य प्रक्रिया आणि रेस्टॉरंटच्या स्टँडर्ड ऑपरेटिंग सूचनांचे नेहमी पालन करा.`
   },
 
   Bangla: {
@@ -266,11 +347,8 @@ Keep these points in mind while spraying.`
 চলুন জেনে নেওয়া যাক কীভাবে প্যানিং করতে হয়।
 
 1. ফ্রিজার থেকে ফ্রোজেন ব্রেডস্টিক বের করুন। ফ্রিজারের তাপমাত্রা -18 ডিগ্রি সেলসিয়াস।
-
 2. প্যাকেট থেকে ব্রেডস্টিক বের করুন।
-
 3. সিলপ্যাট লাইনার দেওয়া ব্রেড প্যানে 10টি ফ্রোজেন ব্রেডস্টিক রাখুন।
-
 4. একটি ট্রেতে 10টির বেশি ব্রেড রাখবেন না।`,
 
     retarding: `রিটার্ডিং।
@@ -299,8 +377,7 @@ Keep these points in mind while spraying.`
 
 প্রুফার কীভাবে প্রস্তুত করবেন?
 
-1. "Proofer" বোতাম চাপুন, যাতে তাপমাত্রা 100°F (37.8°C) থেকে 105°F (40.6°C) এর মধ্যে থাকে।
-
+1. Proofer বোতাম চাপুন, যাতে তাপমাত্রা 100°F (37.8°C) থেকে 105°F (40.6°C) এর মধ্যে থাকে।
 2. আর্দ্রতা 80% থেকে 85% এর মধ্যে থাকা উচিত।
 
 ওভেন কীভাবে প্রস্তুত করবেন?
@@ -316,13 +393,9 @@ Keep these points in mind while spraying.`
 স্প্রেয়িং প্রক্রিয়া জানার আগে ব্রেড কীভাবে প্রস্তুত করতে হয় তা জেনে নেওয়া যাক।
 
 1. রিটার্ডার থেকে ব্রেড বের করে ব্রেড ফর্মে রাখুন।
-
 2. ফর্মটি ধীরে ধীরে তুলুন। ব্রেড বেশি স্পর্শ করবেন না।
-
 3. ব্রেডস্টিকগুলো সোজা করুন।
-
 4. নিশ্চিত করুন যে সব ব্রেডস্টিক ফর্মের এক প্রান্ত থেকে অন্য প্রান্ত পর্যন্ত পৌঁছেছে।
-
 5. ব্রেড অতিরিক্ত টানবেন না।
 
 এখন আপনার ব্রেড স্প্রেয়িংয়ের জন্য প্রস্তুত।
@@ -336,12 +409,47 @@ Keep these points in mind while spraying.`
 গুরুত্বপূর্ণ সতর্কতা:
 
 1. অতিরিক্ত পানি স্প্রে করবেন না।
-
 2. ব্রেডকে পানিতে সম্পূর্ণ ভিজিয়ে দেবেন না।
 
 অতিরিক্ত পানি স্প্রে করলে ব্রেডের গঠন এবং রং নষ্ট হতে পারে। ব্রেডের উপরে ফোস্কাও তৈরি হতে পারে।
 
-স্প্রেয়িং করার সময় এই বিষয়গুলো মনে রাখবেন।`
+স্প্রেয়িং করার সময় এই বিষয়গুলো মনে রাখবেন।`,
+
+    seasoning: `সিজনিং।
+
+স্প্রেয়িংয়ের পরের ধাপ হলো সিজনিং।
+
+ব্রেডের উপরে পানি স্প্রে করার পর, যে ব্রেডগুলোর জন্য সিজনিং প্রয়োজন সেগুলোর উপরে সঠিক সিজনিং ব্যবহার করতে হবে।
+
+আমাদের কাছে 5 ধরনের ব্রেড রয়েছে:
+
+1. Parmesan Oregano
+2. Roasted Garlic
+3. White Italian
+4. Multigrain
+5. Multigrain Honey Oat
+
+আমাদের কাছে 3 ধরনের সিজনিং রয়েছে:
+
+1. Parmesan Oregano Seasoning
+2. Roasted Garlic Seasoning
+3. Honey Oat Mix
+
+কোন ব্রেডে কোন সিজনিং ব্যবহার করতে হবে?
+
+1. Parmesan Oregano ব্রেড - Parmesan Oregano Seasoning ব্যবহার করুন।
+2. Roasted Garlic ব্রেড - Roasted Garlic Seasoning ব্যবহার করুন।
+3. Multigrain Honey Oat ব্রেড - Honey Oat Mix ব্যবহার করুন।
+4. White Italian ব্রেড - সিজনিংয়ের প্রয়োজন নেই।
+5. Multigrain ব্রেড - সিজনিংয়ের প্রয়োজন নেই।
+
+গুরুত্বপূর্ণ বিষয়:
+
+- সিজনিং সবসময় স্প্রেয়িংয়ের পরে করতে হবে।
+- সঠিক ব্রেডের জন্য সঠিক সিজনিং ব্যবহার করুন।
+- White Italian এবং Multigrain ব্রেডে সিজনিং দেওয়ার প্রয়োজন নেই।
+
+ব্রেড তৈরির সঠিক পদ্ধতি এবং রেস্টুরেন্টের স্ট্যান্ডার্ড অপারেটিং নির্দেশাবলী অনুসরণ করুন।`
   },
 
   Kannada: {
@@ -352,11 +460,8 @@ Keep these points in mind while spraying.`
 ಪ್ಯಾನಿಂಗ್ ಹೇಗೆ ಮಾಡಬೇಕು ಎಂದು ತಿಳಿಯೋಣ.
 
 1. ಫ್ರೀಜರ್‌ನಿಂದ ಫ್ರೋಜನ್ ಬ್ರೆಡ್‌ಸ್ಟಿಕ್‌ಗಳನ್ನು ಹೊರತೆಗೆಯಿರಿ. ಫ್ರೀಜರ್‌ನ ತಾಪಮಾನ -18 ಡಿಗ್ರಿ ಸೆಲ್ಸಿಯಸ್ ಆಗಿರುತ್ತದೆ.
-
 2. ಪ್ಯಾಕ್‌ನಿಂದ ಬ್ರೆಡ್‌ಸ್ಟಿಕ್‌ಗಳನ್ನು ಹೊರತೆಗೆಯಿರಿ.
-
 3. ಸಿಲ್ಪ್ಯಾಟ್ ಲೈನರ್ ಇರುವ ಬ್ರೆಡ್ ಪ್ಯಾನ್‌ನಲ್ಲಿ 10 ಫ್ರೋಜನ್ ಬ್ರೆಡ್‌ಸ್ಟಿಕ್‌ಗಳನ್ನು ಇರಿಸಿ.
-
 4. ಒಂದು ಟ್ರೇಯಲ್ಲಿ 10ಕ್ಕಿಂತ ಹೆಚ್ಚು ಬ್ರೆಡ್‌ಗಳನ್ನು ಇಡಬೇಡಿ.`,
 
     retarding: `ರಿಟಾರ್ಡಿಂಗ್.
@@ -385,8 +490,7 @@ Keep these points in mind while spraying.`
 
 ಪ್ರೂಫರ್ ಅನ್ನು ಹೇಗೆ ಸಿದ್ಧಪಡಿಸಬೇಕು?
 
-1. "Proofer" ಬಟನ್ ಒತ್ತಿರಿ. ತಾಪಮಾನವು 100°F (37.8°C) ಮತ್ತು 105°F (40.6°C) ನಡುವೆ ಇರಬೇಕು.
-
+1. Proofer ಬಟನ್ ಒತ್ತಿರಿ. ತಾಪಮಾನವು 100°F (37.8°C) ಮತ್ತು 105°F (40.6°C) ನಡುವೆ ಇರಬೇಕು.
 2. ತೇವಾಂಶವು 80% ಮತ್ತು 85% ನಡುವೆ ಇರಬೇಕು.
 
 ಓವನ್ ಅನ್ನು ಹೇಗೆ ಸಿದ್ಧಪಡಿಸಬೇಕು?
@@ -402,13 +506,9 @@ Keep these points in mind while spraying.`
 ಸ್ಪ್ರೇಯಿಂಗ್ ಪ್ರಕ್ರಿಯೆಯನ್ನು ತಿಳಿದುಕೊಳ್ಳುವ ಮೊದಲು ಬ್ರೆಡ್ ಅನ್ನು ಹೇಗೆ ಸಿದ್ಧಪಡಿಸಬೇಕು ಎಂದು ತಿಳಿಯೋಣ.
 
 1. ರಿಟಾರ್ಡರ್‌ನಿಂದ ಬ್ರೆಡ್ ತೆಗೆದು ಬ್ರೆಡ್ ಫಾರ್ಮ್‌ಗಳಲ್ಲಿ ಇರಿಸಿ.
-
 2. ಫಾರ್ಮ್ ಅನ್ನು ನಿಧಾನವಾಗಿ ಎತ್ತಿ. ಬ್ರೆಡ್ ಅನ್ನು ಹೆಚ್ಚು ಮುಟ್ಟಬೇಡಿ.
-
 3. ಬ್ರೆಡ್‌ಸ್ಟಿಕ್‌ಗಳನ್ನು ನೇರಗೊಳಿಸಿ.
-
 4. ಎಲ್ಲಾ ಬ್ರೆಡ್‌ಸ್ಟಿಕ್‌ಗಳು ಫಾರ್ಮ್‌ನ ಒಂದು ತುದಿಯಿಂದ ಇನ್ನೊಂದು ತುದಿಯವರೆಗೆ ತಲುಪುವಂತೆ ನೋಡಿಕೊಳ್ಳಿ.
-
 5. ಬ್ರೆಡ್ ಅನ್ನು ಅತಿಯಾಗಿ ಎಳೆಯಬೇಡಿ.
 
 ಈಗ ನಿಮ್ಮ ಬ್ರೆಡ್ ಸ್ಪ್ರೇಯಿಂಗ್‌ಗೆ ಸಿದ್ಧವಾಗಿದೆ.
@@ -422,17 +522,52 @@ Keep these points in mind while spraying.`
 ಮುಖ್ಯ ಎಚ್ಚರಿಕೆಗಳು:
 
 1. ಹೆಚ್ಚು ನೀರನ್ನು ಸಿಂಪಡಿಸಬೇಡಿ.
-
 2. ಬ್ರೆಡ್ ಅನ್ನು ನೀರಿನಲ್ಲಿ ಸಂಪೂರ್ಣವಾಗಿ ನೆನೆಸಬೇಡಿ.
 
 ಹೆಚ್ಚು ನೀರನ್ನು ಸಿಂಪಡಿಸುವುದರಿಂದ ಬ್ರೆಡ್‌ನ ವಿನ್ಯಾಸ ಮತ್ತು ಬಣ್ಣಕ್ಕೆ ಹಾನಿಯಾಗಬಹುದು. ಬ್ರೆಡ್‌ನ ಮೇಲ್ಭಾಗದಲ್ಲಿ ಗುಳ್ಳೆಗಳು ಅಥವಾ ಬೊಬ್ಬೆಗಳು ಉಂಟಾಗಬಹುದು.
 
-ಸ್ಪ್ರೇಯಿಂಗ್ ಮಾಡುವಾಗ ಈ ವಿಷಯಗಳನ್ನು ನೆನಪಿನಲ್ಲಿಡಿ.`
+ಸ್ಪ್ರೇಯಿಂಗ್ ಮಾಡುವಾಗ ಈ ವಿಷಯಗಳನ್ನು ನೆನಪಿನಲ್ಲಿಡಿ.`,
+
+    seasoning: `ಸೀಸನಿಂಗ್.
+
+ಸ್ಪ್ರೇಯಿಂಗ್ ನಂತರದ ಮುಂದಿನ ಹಂತವೆಂದರೆ ಸೀಸನಿಂಗ್.
+
+ಬ್ರೆಡ್ ಮೇಲೆ ನೀರನ್ನು ಸ್ಪ್ರೇ ಮಾಡಿದ ನಂತರ, ಸೀಸನಿಂಗ್ ಅಗತ್ಯವಿರುವ ಬ್ರೆಡ್‌ಗಳಿಗೆ ಸರಿಯಾದ ಸೀಸನಿಂಗ್ ಹಾಕಬೇಕು.
+
+ನಮ್ಮಲ್ಲಿ 5 ವಿಧದ ಬ್ರೆಡ್‌ಗಳಿವೆ:
+
+1. Parmesan Oregano
+2. Roasted Garlic
+3. White Italian
+4. Multigrain
+5. Multigrain Honey Oat
+
+ನಮ್ಮಲ್ಲಿ 3 ವಿಧದ ಸೀಸನಿಂಗ್‌ಗಳಿವೆ:
+
+1. Parmesan Oregano Seasoning
+2. Roasted Garlic Seasoning
+3. Honey Oat Mix
+
+ಯಾವ ಬ್ರೆಡ್‌ಗೆ ಯಾವ ಸೀಸನಿಂಗ್ ಬಳಸಬೇಕು?
+
+1. Parmesan Oregano ಬ್ರೆಡ್ - Parmesan Oregano Seasoning ಬಳಸಿ.
+2. Roasted Garlic ಬ್ರೆಡ್ - Roasted Garlic Seasoning ಬಳಸಿ.
+3. Multigrain Honey Oat ಬ್ರೆಡ್ - Honey Oat Mix ಬಳಸಿ.
+4. White Italian ಬ್ರೆಡ್ - ಸೀಸನಿಂಗ್ ಅಗತ್ಯವಿಲ್ಲ.
+5. Multigrain ಬ್ರೆಡ್ - ಸೀಸನಿಂಗ್ ಅಗತ್ಯವಿಲ್ಲ.
+
+ಮುಖ್ಯ ವಿಷಯಗಳು:
+
+- ಸೀಸನಿಂಗ್ ಅನ್ನು ಯಾವಾಗಲೂ ಸ್ಪ್ರೇಯಿಂಗ್ ನಂತರ ಮಾಡಬೇಕು.
+- ಸರಿಯಾದ ಬ್ರೆಡ್‌ಗೆ ಸರಿಯಾದ ಸೀಸನಿಂಗ್ ಬಳಸಿ.
+- White Italian ಮತ್ತು Multigrain ಬ್ರೆಡ್‌ಗಳಿಗೆ ಸೀಸನಿಂಗ್ ಅಗತ್ಯವಿಲ್ಲ.
+
+ಬ್ರೆಡ್ ತಯಾರಿಸುವ ಸರಿಯಾದ ವಿಧಾನ ಮತ್ತು ರೆಸ್ಟೋರೆಂಟ್‌ನ ಸ್ಟ್ಯಾಂಡರ್ಡ್ ಆಪರೇಟಿಂಗ್ ಸೂಚನೆಗಳನ್ನು ಯಾವಾಗಲೂ ಅನುಸರಿಸಿ.`
   }
 };
 
 
-// Language voice settings
+// Voice language settings
 const voiceLanguages = {
   English: "en-IN",
   Hindi: "hi-IN",
@@ -442,7 +577,7 @@ const voiceLanguages = {
 };
 
 
-// Stop any currently playing speech
+// Stop all currently playing speech
 function stopSpeech() {
   if ("speechSynthesis" in window) {
     window.speechSynthesis.cancel();
@@ -450,11 +585,10 @@ function stopSpeech() {
 }
 
 
-// All step cards
+// Handle every step card
 document.querySelectorAll(".step-card").forEach((card) => {
 
   const stepId = card.id;
-
   const description = card.querySelector(".step-description");
   const languageName = card.querySelector(".language-name");
   const readMore = card.querySelector(".read-more");
@@ -466,7 +600,7 @@ document.querySelectorAll(".step-card").forEach((card) => {
   let currentSpeech = null;
 
 
-  // Read More / Read Less visibility
+  // Read More visibility
   function updateReadMore() {
 
     description.classList.remove("expanded");
@@ -475,14 +609,9 @@ document.querySelectorAll(".step-card").forEach((card) => {
     readMore.textContent = "Read More";
 
     requestAnimationFrame(() => {
-
-      if (
-        description.scrollHeight >
-        description.clientHeight + 2
-      ) {
+      if (description.scrollHeight > description.clientHeight + 2) {
         readMore.style.display = "inline-block";
       }
-
     });
   }
 
@@ -498,24 +627,21 @@ document.querySelectorAll(".step-card").forEach((card) => {
     stopSpeech();
 
     listenButton.textContent = "🔊 Listen";
+    currentSpeech = null;
 
     selectedLanguage = language;
     expanded = false;
 
     languageName.textContent = language;
-
-    description.textContent =
-      translations[language][stepId];
+    description.textContent = translations[language][stepId];
 
     description.classList.remove("expanded");
 
     languageButtons.forEach((button) => {
-
       button.classList.toggle(
         "active",
         button.dataset.language === language
       );
-
     });
 
     updateReadMore();
@@ -524,37 +650,29 @@ document.querySelectorAll(".step-card").forEach((card) => {
 
   // Language buttons
   languageButtons.forEach((button) => {
-
     button.addEventListener("click", () => {
-
       changeLanguage(button.dataset.language);
-
     });
-
   });
 
 
-  // Read More / Read Less button
+  // Read More / Read Less
   readMore.addEventListener("click", () => {
 
     expanded = !expanded;
 
     if (expanded) {
-
       description.classList.add("expanded");
       readMore.textContent = "Read Less";
-
     } else {
-
       description.classList.remove("expanded");
       readMore.textContent = "Read More";
-
     }
 
   });
 
 
-  // Listen / Stop button
+  // Listen / Stop
   listenButton.addEventListener("click", () => {
 
     if (!("speechSynthesis" in window)) {
@@ -562,7 +680,7 @@ document.querySelectorAll(".step-card").forEach((card) => {
       return;
     }
 
-    // If this step is already speaking, stop it
+    // Stop this step if it is already speaking
     if (window.speechSynthesis.speaking && currentSpeech) {
 
       stopSpeech();
@@ -573,7 +691,7 @@ document.querySelectorAll(".step-card").forEach((card) => {
       return;
     }
 
-    // Stop any other step's audio
+    // Stop any previous speech
     stopSpeech();
 
     const textToRead = description.textContent.trim();
@@ -596,17 +714,13 @@ document.querySelectorAll(".step-card").forEach((card) => {
     };
 
     speech.onend = () => {
-
       listenButton.textContent = "🔊 Listen";
       currentSpeech = null;
-
     };
 
     speech.onerror = () => {
-
       listenButton.textContent = "🔊 Listen";
       currentSpeech = null;
-
     };
 
     window.speechSynthesis.speak(speech);
@@ -614,7 +728,7 @@ document.querySelectorAll(".step-card").forEach((card) => {
   });
 
 
-  // Default language
+  // Set default language
   changeLanguage("English");
 
 });

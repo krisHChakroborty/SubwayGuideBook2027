@@ -21,7 +21,7 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 140px;
+    scroll-padding-top: 195px;
 }
 
 body {
@@ -35,7 +35,7 @@ body {
     background: linear-gradient(135deg, var(--green-main), var(--green-dark));
     color: #fff;
     text-align: center;
-    padding: 36px 18px 30px;
+    padding: 34px 18px 28px;
     border-bottom: 4px solid var(--yellow-accent);
 }
 
@@ -74,7 +74,7 @@ body {
     z-index: 1000;
     background: #fff;
     border-bottom: 1px solid var(--border-color);
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
 }
 
 .toolbar-inner {
@@ -137,34 +137,75 @@ body {
     touch-action: manipulation;
 }
 
+/* Big Step Jump Buttons */
 .quick-nav {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 6px 16px 12px;
+    padding: 8px 16px 14px;
     display: flex;
-    gap: 8px;
+    gap: 10px;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
     scrollbar-width: thin;
 }
 
-.quick-nav a {
+.step-jump-btn {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 18px;
+    min-height: 46px;
+    border-radius: 12px;
+    border: 2px solid var(--green-main);
+    background: #fff;
+    color: var(--green-dark);
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
     white-space: nowrap;
-    text-decoration: none;
-    font-size: 12px;
-    font-weight: 600;
-    color: var(--text-muted);
-    background: var(--green-tint);
-    border: 1px solid var(--border-color);
-    padding: 6px 12px;
-    border-radius: 999px;
+    box-shadow: 0 2px 6px rgba(8, 116, 67, 0.08);
     touch-action: manipulation;
+    transition: transform 0.12s ease, background 0.18s ease, color 0.18s ease;
 }
 
-.quick-nav a.done {
+.step-jump-btn .jump-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    border-radius: 999px;
+    background: var(--green-light);
+    color: var(--green-dark);
+    font-size: 12px;
+    font-weight: 900;
+}
+
+.step-jump-btn:active {
+    transform: scale(0.96);
+}
+
+.step-jump-btn.active {
+    background: var(--green-dark);
+    color: #fff;
+    border-color: var(--green-dark);
+}
+
+.step-jump-btn.active .jump-num {
+    background: var(--yellow-accent);
+    color: #1f2d25;
+}
+
+.step-jump-btn.done {
     background: var(--green-main);
     color: #fff;
     border-color: var(--green-main);
+}
+
+.step-jump-btn.done .jump-num {
+    background: #fff;
+    color: var(--green-dark);
 }
 
 .container {
@@ -347,7 +388,7 @@ body {
 .image-section {
     width: 100%;
     position: sticky;
-    top: 140px;
+    top: 195px;
     z-index: 1;
 }
 
@@ -401,6 +442,10 @@ body {
 }
 
 @media (max-width: 820px) {
+    html {
+        scroll-padding-top: 215px;
+    }
+
     .step-card {
         grid-template-columns: 1fr;
         padding: 18px;
@@ -417,6 +462,12 @@ body {
 
     .header h1 {
         font-size: 24px;
+    }
+
+    .step-jump-btn {
+        padding: 11px 16px;
+        font-size: 14px;
+        min-height: 48px;
     }
 }
 

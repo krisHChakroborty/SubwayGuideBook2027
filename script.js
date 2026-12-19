@@ -585,13 +585,12 @@ function loadCompleted() {
 function saveCompleted(set) {
     try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify([...set]));
-    } catch (e) {
-        // Ignore storage errors on restricted mobile browsers
-    }
+    } catch (e) {}
 }
 
 const completedSteps = loadCompleted();
 let activeListenButton = null;
+let activeStepId = steps[0].id;
 
 function stopAllSpeech() {
     try {
@@ -606,6 +605,17 @@ function stopAllSpeech() {
     }
 }
 
+function setActiveJumpButton(stepId) {
+    activeStepId = stepId;
+    document.querySelectorAll(".step-jump-btn").forEach(btn => {
+        const isCurrent = btn.getAttribute("data-step") === stepId;
+        btn.classList.toggle("active", isCurrent);
+        if (isCurrent) {
+            btn.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+        }
+    });
+}
+
 function updateProgressUI() {
     const count = completedSteps.size;
     const total = steps.length;
@@ -616,12 +626,12 @@ function updateProgressUI() {
     if (progressFill) progressFill.style.width = `${(count / total) * 100}%`;
 
     steps.forEach(step => {
-        const navLink = document.querySelector(`.quick-nav a[data-step="${step.id}"]`);
+        const jumpBtn = document.querySelector(`.step-jump-btn[data-step="${step.id}"]`);
         const card = document.getElementById(step.id);
         const toggleBtn = card ? card.querySelector(".complete-toggle") : null;
         const isDone = completedSteps.has(step.id);
 
-        if (navLink) navLink.classList.toggle("done", isDone);
+        if (jumpBtn) jumpBtn.classList.toggle("done", isDone);
         if (card) card.classList.toggle("completed", isDone);
         if (toggleBtn) {
             toggleBtn.classList.toggle("checked", isDone);
@@ -639,12 +649,24 @@ document.addEventListener("DOMContentLoaded", () => {
     steps.forEach((step, index) => {
         const num = String(index + 1).padStart(2, "0");
 
-        const link = document.createElement("a");
-        link.href = `#${step.id}`;
-        link.dataset.step = step.id;
-        link.textContent = `${num}. ${step.name}`;
-        quickNav.appendChild(link);
+        // Big Jump Button
+        const jumpBtn = document.createElement("button");
+        jumpBtn.type = "button";
+        jumpBtn.className = "step-jump-btn";
+        jumpBtn.setAttribute("data-step", step.id);
+        jumpBtn.innerHTML = `<span class="jump-num">${index + 1}</span><span>${step.name}</span>`;
+        jumpBtn.addEventListener("click", () => {
+            const target = document.getElementById(step.id);
+            const toolbarHeight = document.querySelector(".sticky-toolbar")?.offsetHeight || 190;
+            if (target) {
+                const top = target.getBoundingClientRect().top + window.scrollY - toolbarHeight - 14;
+                window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+                setActiveJumpButton(step.id);
+            }
+        });
+        quickNav.appendChild(jumpBtn);
 
+        // Step Card
         const card = document.createElement("section");
         card.className = "step-card";
         card.id = step.id;
@@ -800,7 +822,23 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
+    // Highlight active step button on scroll
+    window.addEventListener("scroll", () => {
+        const toolbarHeight = document.querySelector(".sticky-toolbar")?.offsetHeight || 190;
+        let current = steps[0].id;
+        for (const step of steps) {
+            const el = document.getElementById(step.id);
+            if (el && el.getBoundingClientRect().top <= toolbarHeight + 45) {
+                current = step.id;
+            }
+        }
+        if (current !== activeStepId) {
+            setActiveJumpButton(current);
+        }
+    }, { passive: true });
+
     updateProgressUI();
+    setActiveJumpButton(steps[0].id);
 });
 
 window.addEventListener("beforeunload", stopAllSpeech);

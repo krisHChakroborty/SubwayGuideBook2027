@@ -572,14 +572,33 @@ const voiceLanguages = {
 };
 
 const STORAGE_KEY = "subway_bread_sop_completed";
-const completedSteps = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]"));
 
+function loadCompleted() {
+    try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        return new Set(raw ? JSON.parse(raw) : []);
+    } catch (e) {
+        return new Set();
+    }
+}
+
+function saveCompleted(set) {
+    try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify([...set]));
+    } catch (e) {
+        // Ignore storage errors on restricted mobile browsers
+    }
+}
+
+const completedSteps = loadCompleted();
 let activeListenButton = null;
 
 function stopAllSpeech() {
-    if ("speechSynthesis" in window) {
-        window.speechSynthesis.cancel();
-    }
+    try {
+        if ("speechSynthesis" in window) {
+            window.speechSynthesis.cancel();
+        }
+    } catch (e) {}
     if (activeListenButton) {
         activeListenButton.textContent = "🔊 Listen";
         activeListenButton.classList.remove("playing");
@@ -590,8 +609,11 @@ function stopAllSpeech() {
 function updateProgressUI() {
     const count = completedSteps.size;
     const total = steps.length;
-    document.getElementById("progress-text").textContent = `Progress: ${count} / ${total} Steps Completed`;
-    document.getElementById("progress-fill").style.width = `${(count / total) * 100}%`;
+    const progressText = document.getElementById("progress-text");
+    const progressFill = document.getElementById("progress-fill");
+
+    if (progressText) progressText.textContent = `Progress: ${count} / ${total} Steps Completed`;
+    if (progressFill) progressFill.style.width = `${(count / total) * 100}%`;
 
     steps.forEach(step => {
         const navLink = document.querySelector(`.quick-nav a[data-step="${step.id}"]`);
@@ -608,170 +630,177 @@ function updateProgressUI() {
     });
 }
 
-const quickNav = document.getElementById("quick-nav");
-const container = document.getElementById("steps-container");
-const cardControllers = [];
+document.addEventListener("DOMContentLoaded", () => {
+    const quickNav = document.getElementById("quick-nav");
+    const container = document.getElementById("steps-container");
+    const globalSelect = document.getElementById("global-language");
+    const cardControllers = [];
 
-steps.forEach((step, index) => {
-    const num = String(index + 1).padStart(2, "0");
+    steps.forEach((step, index) => {
+        const num = String(index + 1).padStart(2, "0");
 
-    const link = document.createElement("a");
-    link.href = `#${step.id}`;
-    link.dataset.step = step.id;
-    link.textContent = `${num}. ${step.name}`;
-    quickNav.appendChild(link);
+        const link = document.createElement("a");
+        link.href = `#${step.id}`;
+        link.dataset.step = step.id;
+        link.textContent = `${num}. ${step.name}`;
+        quickNav.appendChild(link);
 
-    const card = document.createElement("section");
-    card.className = "step-card";
-    card.id = step.id;
+        const card = document.createElement("section");
+        card.className = "step-card";
+        card.id = step.id;
 
-    const specsHTML = step.specs
-        .map(spec => `<span class="spec-badge">${spec}</span>`)
-        .join("");
+        const specsHTML = step.specs
+            .map(spec => `<span class="spec-badge">${spec}</span>`)
+            .join("");
 
-    card.innerHTML = `
-        <div class="step-content">
-            <div class="step-header-row">
-                <span class="step-number">STEP ${num}</span>
-                <button class="complete-toggle" type="button">Mark Complete</button>
-            </div>
+        card.innerHTML = `
+            <div class="step-content">
+                <div class="step-header-row">
+                    <span class="step-number">STEP ${num}</span>
+                    <button class="complete-toggle" type="button">Mark Complete</button>
+                </div>
 
-            <h2>${step.name}</h2>
+                <h2>${step.name}</h2>
 
-            <div class="specs-row">${specsHTML}</div>
+                <div class="specs-row">${specsHTML}</div>
 
-            <div class="language-section">
-                <span class="language-name">English</span>
-                <div class="languages">
-                    <button type="button" data-language="English">English</button>
-                    <button type="button" data-language="Hindi">हिंदी</button>
-                    <button type="button" data-language="Marathi">मराठी</button>
-                    <button type="button" data-language="Bangla">বাংলা</button>
-                    <button type="button" data-language="Kannada">ಕನ್ನಡ</button>
+                <div class="language-section">
+                    <span class="language-name">English</span>
+                    <div class="languages">
+                        <button type="button" data-language="English">English</button>
+                        <button type="button" data-language="Hindi">हिंदी</button>
+                        <button type="button" data-language="Marathi">मराठी</button>
+                        <button type="button" data-language="Bangla">বাংলা</button>
+                        <button type="button" data-language="Kannada">ಕನ್ನಡ</button>
+                    </div>
+                </div>
+
+                <p class="step-description"></p>
+
+                <div class="actions-row">
+                    <button class="read-more" type="button">Read More</button>
+                    <button class="listen-button" type="button">🔊 Listen</button>
                 </div>
             </div>
 
-            <p class="step-description"></p>
-
-            <div class="actions-row">
-                <button class="read-more" type="button">Read More</button>
-                <button class="listen-button" type="button">🔊 Listen</button>
-            </div>
-        </div>
-
-        <div class="image-section">
-            <div class="image-box">
-                <img
-                    src="${step.image}"
-                    alt="${step.name} step"
-                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-                >
-                <div class="image-placeholder">
-                    <span>Add Image: ${step.image}</span>
+            <div class="image-section">
+                <div class="image-box">
+                    <img
+                        src="${step.image}"
+                        alt="${step.name} step"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                    >
+                    <div class="image-placeholder">
+                        <span>Add Image: ${step.image}</span>
+                    </div>
                 </div>
+                <p class="image-caption">Step ${num}: ${step.name} Process</p>
             </div>
-            <p class="image-caption">Step ${num}: ${step.name} Process</p>
-        </div>
-    `;
+        `;
 
-    container.appendChild(card);
+        container.appendChild(card);
 
-    const description = card.querySelector(".step-description");
-    const languageName = card.querySelector(".language-name");
-    const readMore = card.querySelector(".read-more");
-    const listenButton = card.querySelector(".listen-button");
-    const completeBtn = card.querySelector(".complete-toggle");
-    const languageButtons = card.querySelectorAll(".languages button");
+        const description = card.querySelector(".step-description");
+        const languageName = card.querySelector(".language-name");
+        const readMore = card.querySelector(".read-more");
+        const listenButton = card.querySelector(".listen-button");
+        const completeBtn = card.querySelector(".complete-toggle");
+        const languageButtons = card.querySelectorAll(".languages button");
 
-    let selectedLanguage = "English";
-    let expanded = false;
+        let selectedLanguage = "English";
+        let expanded = false;
 
-    function updateReadMore() {
-        description.classList.remove("expanded");
-        readMore.style.display = "none";
-        readMore.textContent = "Read More";
+        function updateReadMore() {
+            description.classList.remove("expanded");
+            readMore.style.display = "none";
+            readMore.textContent = "Read More";
 
-        requestAnimationFrame(() => {
-            if (description.scrollHeight > description.clientHeight + 2) {
-                readMore.style.display = "inline-block";
-            }
-        });
-    }
-
-    function changeLanguage(language) {
-        if (activeListenButton === listenButton) {
-            stopAllSpeech();
+            setTimeout(() => {
+                if (description.scrollHeight > description.clientHeight + 2) {
+                    readMore.style.display = "inline-block";
+                }
+            }, 50);
         }
-        selectedLanguage = language;
-        expanded = false;
 
-        languageName.textContent = language;
-        description.textContent = step.text[language] || step.text.English;
+        function changeLanguage(language) {
+            if (activeListenButton === listenButton) {
+                stopAllSpeech();
+            }
+            selectedLanguage = language;
+            expanded = false;
+
+            languageName.textContent = language;
+            description.textContent = step.text[language] || step.text.English;
+
+            languageButtons.forEach(btn => {
+                btn.classList.toggle("active", btn.getAttribute("data-language") === language);
+            });
+
+            updateReadMore();
+        }
 
         languageButtons.forEach(btn => {
-            btn.classList.toggle("active", btn.dataset.language === language);
+            btn.addEventListener("click", (e) => {
+                e.preventDefault();
+                changeLanguage(btn.getAttribute("data-language"));
+            });
         });
 
-        updateReadMore();
+        readMore.addEventListener("click", () => {
+            expanded = !expanded;
+            description.classList.toggle("expanded", expanded);
+            readMore.textContent = expanded ? "Read Less" : "Read More";
+        });
+
+        completeBtn.addEventListener("click", () => {
+            if (completedSteps.has(step.id)) {
+                completedSteps.delete(step.id);
+            } else {
+                completedSteps.add(step.id);
+            }
+            saveCompleted(completedSteps);
+            updateProgressUI();
+        });
+
+        listenButton.addEventListener("click", () => {
+            if (!("speechSynthesis" in window)) {
+                alert("Your browser does not support text-to-speech.");
+                return;
+            }
+
+            if (activeListenButton === listenButton) {
+                stopAllSpeech();
+                return;
+            }
+
+            stopAllSpeech();
+
+            const speech = new SpeechSynthesisUtterance(description.textContent.trim());
+            speech.lang = voiceLanguages[selectedLanguage] || "en-IN";
+            speech.rate = 0.92;
+
+            activeListenButton = listenButton;
+            listenButton.textContent = "⏹ Stop";
+            listenButton.classList.add("playing");
+
+            speech.onend = stopAllSpeech;
+            speech.onerror = stopAllSpeech;
+
+            window.speechSynthesis.speak(speech);
+        });
+
+        changeLanguage("English");
+        cardControllers.push(changeLanguage);
+    });
+
+    if (globalSelect) {
+        globalSelect.addEventListener("change", (e) => {
+            const lang = e.target.value;
+            cardControllers.forEach(fn => fn(lang));
+        });
     }
 
-    languageButtons.forEach(btn => {
-        btn.addEventListener("click", () => {
-            changeLanguage(btn.dataset.language);
-        });
-    });
-
-    readMore.addEventListener("click", () => {
-        expanded = !expanded;
-        description.classList.toggle("expanded", expanded);
-        readMore.textContent = expanded ? "Read Less" : "Read More";
-    });
-
-    completeBtn.addEventListener("click", () => {
-        if (completedSteps.has(step.id)) {
-            completedSteps.delete(step.id);
-        } else {
-            completedSteps.add(step.id);
-        }
-        localStorage.setItem(STORAGE_KEY, JSON.stringify([...completedSteps]));
-        updateProgressUI();
-    });
-
-    listenButton.addEventListener("click", () => {
-        if (!("speechSynthesis" in window)) {
-            alert("Your browser does not support text-to-speech.");
-            return;
-        }
-
-        if (activeListenButton === listenButton) {
-            stopAllSpeech();
-            return;
-        }
-
-        stopAllSpeech();
-
-        const speech = new SpeechSynthesisUtterance(description.textContent.trim());
-        speech.lang = voiceLanguages[selectedLanguage] || "en-IN";
-        speech.rate = 0.92;
-
-        activeListenButton = listenButton;
-        listenButton.textContent = "⏹ Stop";
-        listenButton.classList.add("playing");
-
-        speech.onend = stopAllSpeech;
-        speech.onerror = stopAllSpeech;
-
-        window.speechSynthesis.speak(speech);
-    });
-
-    changeLanguage("English");
-    cardControllers.push(changeLanguage);
+    updateProgressUI();
 });
 
-document.getElementById("global-language").addEventListener("change", (e) => {
-    const lang = e.target.value;
-    cardControllers.forEach(fn => fn(lang));
-});
-
-updateProgressUI();
 window.addEventListener("beforeunload", stopAllSpeech);

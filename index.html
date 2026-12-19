@@ -2,48 +2,78 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Subway Bread Preparation Guide | 11-Step SOP</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subway Bread Preparation Guide | 12" & 4" SOP</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+    <div id="js-warning">
+        ⚠️ JavaScript disabled or script.js not loaded! Please keep all 3 files in the same folder and open index.html in Google Chrome.
+    </div>
+
     <header class="header">
-        <div class="header-inner">
-            <span class="badge-top">TRAINING & SOP GUIDE</span>
-            <h1>Subway Bread Preparation Guide</h1>
-            <p>Master all 11 steps to achieve Gold Standard bread every bake</p>
-        </div>
+        <span class="badge-top">TRAINING &amp; SOP GUIDE</span>
+        <h1>Subway Bread Preparation Guide</h1>
+        <p>Tap a bread size below to open its 11-step preparation guide</p>
     </header>
 
-    <nav class="sticky-toolbar" aria-label="Guide Controls">
-        <div class="toolbar-inner">
-            <div class="progress-wrap">
-                <span id="progress-text">Progress: 0 / 11 Steps Completed</span>
-                <div class="progress-bar">
-                    <div class="progress-fill" id="progress-fill"></div>
+    <section class="mode-selector-section" id="mode-selector-section" aria-label="Choose Bread Size">
+        <div class="mode-selector-box">
+            <div class="mode-title">Select Bread Making Process</div>
+            <div class="mode-buttons">
+                <button type="button" class="mode-btn" data-mode="12inch">
+                    <span class="mode-tag">11 STEPS • GOLD STANDARD</span>
+                    <span class="mode-name">🍞 12 Inch Bread Making Process</span>
+                    <span class="mode-sub">Open 12-inch SOP steps (includes MRD sticker)</span>
+                </button>
+                <button type="button" class="mode-btn" data-mode="4inch">
+                    <span class="mode-tag">11 STEPS • WITH CUTTING</span>
+                    <span class="mode-name">🥖 4 Inch Bread Making Process</span>
+                    <span class="mode-sub">Open 4-inch SOP steps (includes Cutting)</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <div class="guide-workspace" id="guide-workspace" hidden>
+        <nav class="sticky-toolbar" aria-label="Guide Controls">
+            <div class="toolbar-inner">
+                <button type="button" class="back-btn" id="back-to-modes">← Change Bread Size</button>
+
+                <div class="progress-wrap">
+                    <span id="progress-text">Progress: 0 / 11 Completed</span>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                </div>
+
+                <div class="global-lang-wrap">
+                    <label for="global-language">Language:</label>
+                    <select id="global-language">
+                        <option value="English">English</option>
+                        <option value="Hindi">हिंदी (Hindi)</option>
+                        <option value="Marathi">मराठी (Marathi)</option>
+                        <option value="Bangla">বাংলা (Bangla)</option>
+                        <option value="Kannada">ಕನ್ನಡ (Kannada)</option>
+                    </select>
                 </div>
             </div>
 
-            <div class="global-lang-wrap">
-                <label for="global-language">Language:</label>
-                <select id="global-language">
-                    <option value="English">English</option>
-                    <option value="Hindi">हिंदी (Hindi)</option>
-                    <option value="Marathi">मराठी (Marathi)</option>
-                    <option value="Bangla">বাংলা (Bangla)</option>
-                    <option value="Kannada">ಕನ್ನಡ (Kannada)</option>
-                </select>
+            <div class="quick-nav" id="quick-nav"></div>
+        </nav>
+
+        <main class="container">
+            <div class="active-mode-banner" id="active-mode-banner">
+                <span id="banner-title"></span>
+                <span id="banner-count">11 Steps</span>
             </div>
-        </div>
-
-        <div class="quick-nav" id="quick-nav" aria-label="Jump to Step"></div>
-    </nav>
-
-    <main class="container" id="steps-container"></main>
+            <div id="steps-container"></div>
+        </main>
+    </div>
 
     <footer class="footer">
-        <p>Subway Bread Preparation Guide &bull; 11-Step Standard Operating Procedure</p>
+        <p>Subway Bread Preparation Guide &bull; 12 Inch &amp; 4 Inch Standard Operating Procedure</p>
     </footer>
 
     <script src="script.js"></script>

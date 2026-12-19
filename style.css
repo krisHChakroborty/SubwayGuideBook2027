@@ -1,242 +1,243 @@
+
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  background: #f2f6f3;
-  color: #26352c;
-  line-height: 1.6;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f2f6f3;
+    color: #26352c;
+    line-height: 1.6;
 }
 
 .header {
-  background: #087443;
-  color: white;
-  text-align: center;
-  padding: 35px 15px;
+    background: #087443;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
 }
 
 .header h1 {
-  font-size: 30px;
-  margin-bottom: 5px;
+    font-size: 30px;
+    margin-bottom: 5px;
 }
 
 .header p {
-  font-size: 15px;
-  opacity: 0.9;
+    font-size: 15px;
+    opacity: 0.9;
 }
 
 .container {
-  max-width: 1200px;
-  margin: 30px auto;
-  padding: 0 18px;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 18px;
 }
 
 .step-card {
-  display: grid;
-  grid-template-columns: 1.3fr 0.9fr;
-  gap: 30px;
-  background: white;
-  padding: 28px;
-  margin-bottom: 28px;
-  border-radius: 15px;
-  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
-  align-items: center;
+    display: grid;
+    grid-template-columns: 1.3fr 0.9fr;
+    gap: 30px;
+    background: white;
+    padding: 28px;
+    margin-bottom: 28px;
+    border-radius: 15px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.07);
+    align-items: center;
 }
 
 .step-content {
-  min-width: 0;
+    min-width: 0;
 }
 
 .step-number {
-  display: inline-block;
-  background: #e0f3e8;
-  color: #087443;
-  padding: 5px 13px;
-  border-radius: 20px;
-  font-size: 12px;
-  font-weight: bold;
-  letter-spacing: 1px;
-  margin-bottom: 10px;
+    display: inline-block;
+    background: #e0f3e8;
+    color: #087443;
+    padding: 5px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
 }
 
 .step-card h2 {
-  color: #087443;
-  font-size: 27px;
-  margin-bottom: 15px;
+    color: #087443;
+    font-size: 27px;
+    margin-bottom: 15px;
 }
 
 .language-section {
-  margin-bottom: 15px;
+    margin-bottom: 15px;
 }
 
 .language-name {
-  display: block;
-  font-size: 13px;
-  font-weight: bold;
-  color: #666;
-  margin-bottom: 8px;
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    color: #666;
+    margin-bottom: 8px;
 }
 
 .languages {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 7px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
 }
 
 .languages button {
-  border: 1px solid #087443;
-  background: white;
-  color: #087443;
-  padding: 7px 11px;
-  border-radius: 6px;
-  cursor: pointer;
-  font-size: 12px;
-  transition: 0.2s;
+    border: 1px solid #087443;
+    background: white;
+    color: #087443;
+    padding: 7px 11px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: 0.2s;
 }
 
 .languages button:hover,
 .languages button.active {
-  background: #087443;
-  color: white;
+    background: #087443;
+    color: white;
 }
 
 .step-description {
-  white-space: pre-line;
-  font-size: 15px;
-  color: #3e4841;
-  max-height: 10.5em;
-  overflow: hidden;
-  transition: max-height 0.3s ease;
+    white-space: pre-line;
+    font-size: 15px;
+    color: #3e4841;
+    max-height: 10.5em;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
 }
 
 .step-description.expanded {
-  max-height: none;
+    max-height: none;
 }
 
 .read-more,
 .listen-button {
-  border: none;
-  padding: 10px 17px;
-  border-radius: 7px;
-  font-size: 14px;
-  font-weight: 600;
-  cursor: pointer;
-  margin-top: 12px;
-  margin-right: 7px;
-  transition: 0.2s;
+    border: none;
+    padding: 10px 17px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 12px;
+    margin-right: 7px;
+    transition: 0.2s;
 }
 
 .read-more {
-  display: none;
-  background: #e0f3e8;
-  color: #087443;
+    display: none;
+    background: #e0f3e8;
+    color: #087443;
 }
 
 .read-more:hover {
-  background: #c9ead7;
+    background: #c9ead7;
 }
 
 .listen-button {
-  background: #087443;
-  color: white;
+    background: #087443;
+    color: white;
 }
 
 .listen-button:hover {
-  background: #055b34;
+    background: #055b34;
 }
 
 .image-section {
-  width: 100%;
+    width: 100%;
 }
 
 .image-box {
-  width: 100%;
-  height: 280px;
-  background: #edf2ee;
-  border-radius: 12px;
-  overflow: hidden;
+    width: 100%;
+    height: 280px;
+    background: #edf2ee;
+    border-radius: 12px;
+    overflow: hidden;
 }
 
 .image-box img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
 }
 
 .image-placeholder {
-  display: none;
-  width: 100%;
-  height: 100%;
-  align-items: center;
-  justify-content: center;
-  color: #718078;
-  font-size: 15px;
-  font-weight: bold;
+    display: none;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    color: #718078;
+    font-size: 15px;
+    font-weight: bold;
 }
 
 .image-caption {
-  text-align: center;
-  color: #68756d;
-  font-size: 13px;
-  margin-top: 8px;
+    text-align: center;
+    color: #68756d;
+    font-size: 13px;
+    margin-top: 8px;
 }
 
 .footer {
-  background: #075c39;
-  color: white;
-  text-align: center;
-  padding: 20px;
-  margin-top: 40px;
+    background: #075c39;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
 }
 
 @media (max-width: 768px) {
-  .header {
-    padding: 25px 12px;
-  }
+    .header {
+        padding: 25px 12px;
+    }
 
-  .header h1 {
-    font-size: 23px;
-  }
+    .header h1 {
+        font-size: 23px;
+    }
 
-  .container {
-    margin: 18px auto;
-    padding: 0 12px;
-  }
+    .container {
+        margin: 18px auto;
+        padding: 0 12px;
+    }
 
-  .step-card {
-    grid-template-columns: 1fr;
-    gap: 20px;
-    padding: 20px;
-  }
+    .step-card {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 20px;
+    }
 
-  .step-card h2 {
-    font-size: 24px;
-  }
+    .step-card h2 {
+        font-size: 24px;
+    }
 
-  .image-box {
-    height: 230px;
-  }
+    .image-box {
+        height: 230px;
+    }
 }
 
 @media (max-width: 420px) {
-  .languages {
-    gap: 6px;
-  }
+    .languages {
+        gap: 6px;
+    }
 
-  .languages button {
-    padding: 7px 9px;
-    font-size: 11px;
-  }
+    .languages button {
+        padding: 7px 9px;
+        font-size: 11px;
+    }
 
-  .step-card {
-    padding: 16px;
-  }
+    .step-card {
+        padding: 16px;
+    }
 
-  .image-box {
-    height: 200px;
-  }
+    .image-box {
+        height: 200px;
+    }
 }

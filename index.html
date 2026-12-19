@@ -1,23 +1,49 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Subway Bread Preparation Guide</title>
+    <title>Subway Bread Preparation Guide | 11-Step SOP</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <header class="header">
-        <h1>Subway Bread Preparation Guide</h1>
-        <p>Learn the complete bread preparation process step by step</p>
+        <div class="header-inner">
+            <span class="badge-top">TRAINING & SOP GUIDE</span>
+            <h1>Subway Bread Preparation Guide</h1>
+            <p>Master all 11 steps to achieve Gold Standard bread every bake</p>
+        </div>
     </header>
+
+    <nav class="sticky-toolbar" aria-label="Guide Controls">
+        <div class="toolbar-inner">
+            <div class="progress-wrap">
+                <span id="progress-text">Progress: 0 / 11 Steps Completed</span>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+            </div>
+
+            <div class="global-lang-wrap">
+                <label for="global-language">Language:</label>
+                <select id="global-language">
+                    <option value="English">English</option>
+                    <option value="Hindi">हिंदी (Hindi)</option>
+                    <option value="Marathi">मराठी (Marathi)</option>
+                    <option value="Bangla">বাংলা (Bangla)</option>
+                    <option value="Kannada">ಕನ್ನಡ (Kannada)</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="quick-nav" id="quick-nav"></div>
+    </nav>
 
     <main class="container" id="steps-container"></main>
 
     <footer class="footer">
-        <p>Subway Bread Preparation Guide | Training & Learning</p>
+        <p>Subway Bread Preparation Guide &bull; 11-Step Standard Operating Procedure</p>
     </footer>
 
     <script src="script.js"></script>

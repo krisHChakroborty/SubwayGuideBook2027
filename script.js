@@ -162,8 +162,8 @@ function stopSpeech() {
 function showModeSelector() {
     stopSpeech();
     currentMode = null;
-    document.getElementById("guide-workspace").hidden = true;
-    document.getElementById("mode-selector-section").style.display = "flex";
+    document.getElementById("guide-workspace").classList.add("is-hidden");
+    document.getElementById("mode-selector-section").classList.remove("is-hidden");
     window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
@@ -175,21 +175,22 @@ function updateProgress() {
     const total = modeSteps.length;
 
     document.getElementById("progress-text").textContent =
-        modes[currentMode].title + " — " + count + " / " + total + " Completed";
+        count + " / " + total + " Completed";
     document.getElementById("progress-fill").style.width = ((count / total) * 100) + "%";
 }
 
 function updateReadMore(card) {
     const desc = card.querySelector(".step-description");
     const btn = card.querySelector(".read-more");
+    if (!desc || !btn) return;
     desc.classList.remove("expanded");
     btn.style.display = "none";
     btn.textContent = "Read More";
-    setTimeout(function () {
-        if (desc.scrollHeight > desc.clientHeight + 2) {
+    requestAnimationFrame(function () {
+        if (desc.scrollHeight > desc.clientHeight + 4) {
             btn.style.display = "inline-block";
         }
-    }, 30);
+    });
 }
 
 function setCardLanguage(card, lang) {
@@ -214,10 +215,10 @@ function openMode(modeKey) {
     const modeData = modes[modeKey];
     const doneSet = completedByMode[modeKey];
 
-    document.getElementById("mode-selector-section").style.display = "none";
-    document.getElementById("guide-workspace").hidden = false;
+    document.getElementById("mode-selector-section").classList.add("is-hidden");
+    document.getElementById("guide-workspace").classList.remove("is-hidden");
 
-    document.getElementById("banner-title").textContent = "Showing: " + modeData.title;
+    document.getElementById("banner-title").textContent = modeData.title;
     document.getElementById("banner-count").textContent = modeData.steps.length + " Steps";
 
     const quickNav = document.getElementById("quick-nav");
@@ -289,36 +290,34 @@ function openMode(modeKey) {
 }
 
 document.addEventListener("click", function (e) {
-    // Back to 2 Bread Size Buttons
     if (e.target.closest("#back-to-modes")) {
         showModeSelector();
         return;
     }
 
-    // Mode Buttons (12 Inch / 4 Inch)
     const modeBtn = e.target.closest(".mode-btn");
     if (modeBtn) {
         openMode(modeBtn.getAttribute("data-mode"));
         return;
     }
 
-    // Step Jump Buttons
     const jumpBtn = e.target.closest(".step-jump-btn");
     if (jumpBtn && currentMode) {
         const stepId = jumpBtn.getAttribute("data-jump");
         const targetCard = document.getElementById(currentMode + "-" + stepId);
-        const toolbarHeight = document.querySelector(".sticky-toolbar").offsetHeight || 160;
+        const toolbar = document.getElementById("sticky-toolbar");
+        const toolbarHeight = toolbar ? toolbar.offsetHeight : 140;
         if (targetCard) {
-            const y = targetCard.getBoundingClientRect().top + window.pageYOffset - toolbarHeight - 12;
+            const y = targetCard.getBoundingClientRect().top + window.pageYOffset - toolbarHeight - 10;
             window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
             document.querySelectorAll(".step-jump-btn").forEach(function (b) {
                 b.classList.toggle("active", b === jumpBtn);
             });
+            jumpBtn.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
         }
         return;
     }
 
-    // Card Language Buttons
     const langBtn = e.target.closest(".lang-btn");
     if (langBtn && currentMode) {
         stopSpeech();
@@ -327,7 +326,6 @@ document.addEventListener("click", function (e) {
         return;
     }
 
-    // Complete Toggle Buttons
     const compBtn = e.target.closest(".complete-toggle");
     if (compBtn && currentMode) {
         const stepId = compBtn.getAttribute("data-complete");
@@ -352,7 +350,6 @@ document.addEventListener("click", function (e) {
         return;
     }
 
-    // Read More
     const readBtn = e.target.closest(".read-more");
     if (readBtn) {
         const card = readBtn.closest(".step-card");
@@ -362,11 +359,10 @@ document.addEventListener("click", function (e) {
         return;
     }
 
-    // Listen TTS
     const listenBtn = e.target.closest(".listen-button");
     if (listenBtn) {
         if (!("speechSynthesis" in window)) {
-            alert("Text-to-speech is not supported in this browser.");
+            alert("Text-to-speech is not supported on this browser.");
             return;
         }
         if (activeListenBtn === listenBtn) {
@@ -374,21 +370,25 @@ document.addEventListener("click", function (e) {
             return;
         }
         stopSpeech();
-        const card = listenBtn.closest(".step-card");
-        const lang = card.getAttribute("data-lang") || "English";
-        const text = card.querySelector(".step-description").textContent.trim();
+        try {
+            const card = listenBtn.closest(".step-card");
+            const lang = card.getAttribute("data-lang") || "English";
+            const text = card.querySelector(".step-description").textContent.trim();
 
-        const speech = new SpeechSynthesisUtterance(text);
-        speech.lang = voiceLanguages[lang] || "en-IN";
-        speech.rate = 0.92;
+            const speech = new SpeechSynthesisUtterance(text);
+            speech.lang = voiceLanguages[lang] || "en-IN";
+            speech.rate = 0.92;
 
-        activeListenBtn = listenBtn;
-        listenBtn.textContent = "⏹ Stop";
-        listenBtn.classList.add("playing");
+            activeListenBtn = listenBtn;
+            listenBtn.textContent = "⏹ Stop";
+            listenBtn.classList.add("playing");
 
-        speech.onend = stopSpeech;
-        speech.onerror = stopSpeech;
-        window.speechSynthesis.speak(speech);
+            speech.onend = stopSpeech;
+            speech.onerror = stopSpeech;
+            window.speechSynthesis.speak(speech);
+        } catch (err) {
+            stopSpeech();
+        }
     }
 });
 

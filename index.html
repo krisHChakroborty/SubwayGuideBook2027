@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>Subway Bread Preparation Guide | 12" & 4" SOP</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -36,10 +36,10 @@
         </div>
     </section>
 
-    <div class="guide-workspace" id="guide-workspace" hidden>
-        <nav class="sticky-toolbar" aria-label="Guide Controls">
+    <div class="guide-workspace is-hidden" id="guide-workspace">
+        <nav class="sticky-toolbar" id="sticky-toolbar" aria-label="Guide Controls">
             <div class="toolbar-inner">
-                <button type="button" class="back-btn" id="back-to-modes">← Change Bread Size</button>
+                <button type="button" class="back-btn" id="back-to-modes">← Change Size</button>
 
                 <div class="progress-wrap">
                     <span id="progress-text">Progress: 0 / 11 Completed</span>
@@ -49,13 +49,13 @@
                 </div>
 
                 <div class="global-lang-wrap">
-                    <label for="global-language">Language:</label>
+                    <label for="global-language">Lang:</label>
                     <select id="global-language">
                         <option value="English">English</option>
-                        <option value="Hindi">हिंदी (Hindi)</option>
-                        <option value="Marathi">मराठी (Marathi)</option>
-                        <option value="Bangla">বাংলা (Bangla)</option>
-                        <option value="Kannada">ಕನ್ನಡ (Kannada)</option>
+                        <option value="Hindi">हिंदी</option>
+                        <option value="Marathi">मराठी</option>
+                        <option value="Bangla">বাংলা</option>
+                        <option value="Kannada">ಕನ್ನಡ</option>
                     </select>
                 </div>
             </div>
@@ -73,7 +73,7 @@
     </div>
 
     <footer class="footer">
-        <p>Subway Bread Preparation Guide &bull; 12 Inch &amp; 4 Inch Standard Operating Procedure</p>
+        <p>Subway Bread Preparation Guide &bull; 12 Inch &amp; 4 Inch SOP</p>
     </footer>
 
     <script src="script.js"></script>
